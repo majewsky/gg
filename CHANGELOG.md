@@ -3,6 +3,12 @@ SPDX-FileCopyrightText: 2026 Stefan Majewsky <majewsky@gmx.net>
 SPDX-License-Identifier: Apache-2.0
 -->
 
+# v1.23.0 (TBD)
+
+Changes:
+
+- Add package syncext with types Mutexed, RWMutexed.
+
 # v1.22.0 (2026-12-03)
 
 Changes:

@@ -32,6 +32,10 @@ My personal extension of the standard library.
 - [microprom](./microprom/): a minimal alternative implementation of [promhttp](https://pkg.go.dev/github.com/prometheus/client_golang/prometheus/promhttp)
 - [pathrouter](./pathrouter/): HTTP router that differentiates endpoints based on paths without any regex matching
 
+### Addons for sync
+
+- [syncext](./syncext/): additional concurrency primitives
+
 ### Addons for testing
 
 - [assert](./assert/): assertions for use in unit tests, plus a testing harness for test assertions like the ones in this package
